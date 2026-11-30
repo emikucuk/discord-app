@@ -8,6 +8,13 @@
       "discountPercent": 60,
       "final": 1279
     },
+    "611790": {
+      "periodKey": "55:1124",
+      "notifiedAt": "2026-11-30T21:44:53.562Z",
+      "title": "House Party",
+      "discountPercent": 55,
+      "final": 1124
+    },
     "699130": {
       "periodKey": "75:499",
       "notifiedAt": "2026-11-23T20:40:06.260Z",
@@ -15,12 +22,12 @@
       "discountPercent": 75,
       "final": 499
     },
-    "1003520": {
-      "periodKey": "60:79",
-      "notifiedAt": "2026-11-23T20:40:07.793Z",
-      "title": "Hentai Crush",
-      "discountPercent": 60,
-      "final": 79
+    "764930": {
+      "periodKey": "20:999",
+      "notifiedAt": "2026-11-30T21:44:54.899Z",
+      "title": "Hubert",
+      "discountPercent": 20,
+      "final": 999
     },
     "1202690": {
       "periodKey": "90:44",
@@ -28,13 +35,6 @@
       "title": "Sex with the Devil",
       "discountPercent": 90,
       "final": 44
-    },
-    "1501310": {
-      "periodKey": "20:999",
-      "notifiedAt": "2026-11-21T16:28:39.925Z",
-      "title": "The Ranchers",
-      "discountPercent": 20,
-      "final": 999
     },
     "1627720": {
       "periodKey": "50:1799",
@@ -84,13 +84,6 @@
       "title": "Ghost of Tsushima YÖNETMENİN SÜRÜMÜ",
       "discountPercent": 50,
       "final": 2999
-    },
-    "2420660": {
-      "periodKey": "60:419",
-      "notifiedAt": "2026-11-26T18:42:36.302Z",
-      "title": "Neva",
-      "discountPercent": 60,
-      "final": 419
     },
     "2608620": {
       "periodKey": "85:53",
