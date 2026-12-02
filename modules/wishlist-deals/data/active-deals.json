@@ -36,13 +36,6 @@
       "discountPercent": 90,
       "final": 44
     },
-    "1627720": {
-      "periodKey": "50:1799",
-      "notifiedAt": "2026-11-17T17:57:57.081Z",
-      "title": "Lies of P",
-      "discountPercent": 50,
-      "final": 1799
-    },
     "1643320": {
       "periodKey": "30:4059",
       "notifiedAt": "2026-11-21T16:28:41.325Z",
@@ -78,13 +71,6 @@
       "discountPercent": 40,
       "final": 1079
     },
-    "2215430": {
-      "periodKey": "50:2999",
-      "notifiedAt": "2026-11-20T17:23:47.356Z",
-      "title": "Ghost of Tsushima YÖNETMENİN SÜRÜMÜ",
-      "discountPercent": 50,
-      "final": 2999
-    },
     "2608620": {
       "periodKey": "85:53",
       "notifiedAt": "2026-11-23T20:40:11.996Z",
@@ -106,6 +92,13 @@
       "discountPercent": 50,
       "final": 599
     },
+    "3161310": {
+      "periodKey": "15:1529",
+      "notifiedAt": "2026-12-02T06:16:03.061Z",
+      "title": "Hela: of Mice & Magic",
+      "discountPercent": 15,
+      "final": 1529
+    },
     "3751260": {
       "periodKey": "20:3999",
       "notifiedAt": "2026-11-23T20:40:13.631Z",
@@ -113,12 +106,12 @@
       "discountPercent": 20,
       "final": 3999
     },
-    "3861710": {
-      "periodKey": "20:639",
-      "notifiedAt": "2026-11-27T18:32:43.010Z",
-      "title": "Otterly Lost",
-      "discountPercent": 20,
-      "final": 639
+    "3834090": {
+      "periodKey": "30:405",
+      "notifiedAt": "2026-12-02T06:16:04.370Z",
+      "title": "YAPYAP",
+      "discountPercent": 30,
+      "final": 405
     },
     "4156500": {
       "periodKey": "10:719",
@@ -133,13 +126,6 @@
       "title": "Reshine",
       "discountPercent": 20,
       "final": 519
-    },
-    "4435490": {
-      "periodKey": "15:5949",
-      "notifiedAt": "2026-11-28T17:14:39.732Z",
-      "title": "Call of Duty®: Modern Warfare® 4",
-      "discountPercent": 15,
-      "final": 5949
     },
     "4776500": {
       "periodKey": "10:449",
