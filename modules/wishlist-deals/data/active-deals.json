@@ -92,13 +92,6 @@
       "discountPercent": 41,
       "final": 707
     },
-    "3047750": {
-      "periodKey": "50:599",
-      "notifiedAt": "2026-11-21T16:28:44.391Z",
-      "title": "Herdling",
-      "discountPercent": 50,
-      "final": 599
-    },
     "3161310": {
       "periodKey": "15:1529",
       "notifiedAt": "2026-12-02T06:16:03.061Z",
@@ -154,13 +147,6 @@
       "title": "Chop Chop Inc.",
       "discountPercent": 30,
       "final": 524
-    },
-    "4776500": {
-      "periodKey": "10:449",
-      "notifiedAt": "2026-11-27T18:32:39.313Z",
-      "title": "Carry On Together",
-      "discountPercent": 10,
-      "final": 449
     }
   }
 }
