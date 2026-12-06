@@ -147,6 +147,13 @@
       "title": "Chop Chop Inc.",
       "discountPercent": 30,
       "final": 524
+    },
+    "4512570": {
+      "periodKey": "20:399",
+      "notifiedAt": "2026-12-06T17:31:58.668Z",
+      "title": "A Game About Chopping Trees",
+      "discountPercent": 20,
+      "final": 399
     }
   }
 }
