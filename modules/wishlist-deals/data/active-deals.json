@@ -1,26 +1,19 @@
 {
   "version": 1,
   "deals": {
-    "611790": {
-      "periodKey": "55:1124",
-      "notifiedAt": "2026-11-30T21:44:53.562Z",
-      "title": "House Party",
-      "discountPercent": 55,
-      "final": 1124
+    "440880": {
+      "periodKey": "80:99",
+      "notifiedAt": "2026-12-07T22:13:34.270Z",
+      "title": "The Count Lucanor",
+      "discountPercent": 80,
+      "final": 99
     },
-    "764930": {
-      "periodKey": "20:999",
-      "notifiedAt": "2026-11-30T21:44:54.899Z",
-      "title": "Hubert",
-      "discountPercent": 20,
-      "final": 999
-    },
-    "1202690": {
-      "periodKey": "90:44",
-      "notifiedAt": "2026-11-23T20:40:09.183Z",
-      "title": "Sex with the Devil",
-      "discountPercent": 90,
-      "final": 44
+    "1588550": {
+      "periodKey": "34:989",
+      "notifiedAt": "2026-12-07T22:13:35.533Z",
+      "title": "Cairn",
+      "discountPercent": 34,
+      "final": 989
     },
     "1643320": {
       "periodKey": "40:2579",
@@ -43,26 +36,12 @@
       "discountPercent": 41,
       "final": 341
     },
-    "2001120": {
-      "periodKey": "40:2999",
-      "notifiedAt": "2026-11-28T17:14:41.536Z",
-      "title": "Split Fiction",
-      "discountPercent": 40,
-      "final": 2999
-    },
     "2254990": {
       "periodKey": "20:1079",
       "notifiedAt": "2026-12-04T17:30:49.465Z",
       "title": "Permafrost",
       "discountPercent": 20,
       "final": 1079
-    },
-    "2608620": {
-      "periodKey": "85:53",
-      "notifiedAt": "2026-11-23T20:40:11.996Z",
-      "title": "Sex, Please",
-      "discountPercent": 85,
-      "final": 53
     },
     "2747330": {
       "periodKey": "20:463",
@@ -113,13 +92,6 @@
       "discountPercent": 34,
       "final": 2969
     },
-    "3751260": {
-      "periodKey": "20:3999",
-      "notifiedAt": "2026-11-23T20:40:13.631Z",
-      "title": "The Blood of Dawnwalker",
-      "discountPercent": 20,
-      "final": 3999
-    },
     "3764200": {
       "periodKey": "43:2991",
       "notifiedAt": "2026-12-04T17:30:57.455Z",
@@ -154,6 +126,13 @@
       "title": "A Game About Chopping Trees",
       "discountPercent": 20,
       "final": 399
+    },
+    "5117550": {
+      "periodKey": "15:313",
+      "notifiedAt": "2026-12-07T22:13:32.802Z",
+      "title": "Fart Together",
+      "discountPercent": 15,
+      "final": 313
     }
   }
 }
