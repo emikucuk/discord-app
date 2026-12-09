@@ -8,6 +8,13 @@
       "discountPercent": 80,
       "final": 99
     },
+    "1451940": {
+      "periodKey": "66:288",
+      "notifiedAt": "2026-12-09T23:46:02.916Z",
+      "title": "NEEDY GIRL OVERDOSE",
+      "discountPercent": 66,
+      "final": 288
+    },
     "1588550": {
       "periodKey": "34:989",
       "notifiedAt": "2026-12-07T22:13:35.533Z",
@@ -21,6 +28,13 @@
       "title": "S.T.A.L.K.E.R. 2: Heart of Chornobyl",
       "discountPercent": 40,
       "final": 2579
+    },
+    "1663850": {
+      "periodKey": "30:573",
+      "notifiedAt": "2026-12-09T23:46:04.782Z",
+      "title": "REPLACED",
+      "discountPercent": 30,
+      "final": 573
     },
     "1752080": {
       "periodKey": "10:1615",
@@ -64,6 +78,13 @@
       "discountPercent": 10,
       "final": 836
     },
+    "2756770": {
+      "periodKey": "65:244",
+      "notifiedAt": "2026-12-09T23:46:06.305Z",
+      "title": "Tavern Manager Simulator 🍻",
+      "discountPercent": 65,
+      "final": 244
+    },
     "2880730": {
       "periodKey": "41:707",
       "notifiedAt": "2026-12-03T10:47:27.246Z",
@@ -91,6 +112,13 @@
       "title": "PRAGMATA",
       "discountPercent": 34,
       "final": 2969
+    },
+    "3393280": {
+      "periodKey": "25:599",
+      "notifiedAt": "2026-12-09T23:46:07.758Z",
+      "title": "Anime Shop Simulator ✨",
+      "discountPercent": 25,
+      "final": 599
     },
     "3764200": {
       "periodKey": "43:2991",
