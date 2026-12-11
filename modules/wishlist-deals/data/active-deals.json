@@ -8,6 +8,20 @@
       "discountPercent": 80,
       "final": 99
     },
+    "1227890": {
+      "periodKey": "70:60",
+      "notifiedAt": "2026-12-11T02:07:37.307Z",
+      "title": "Summer Memories",
+      "discountPercent": 70,
+      "final": 60
+    },
+    "1374490": {
+      "periodKey": "30:1399",
+      "notifiedAt": "2026-12-11T02:07:38.635Z",
+      "title": "RuneScape: Dragonwilds",
+      "discountPercent": 30,
+      "final": 1399
+    },
     "1451940": {
       "periodKey": "66:288",
       "notifiedAt": "2026-12-09T23:46:02.916Z",
@@ -50,12 +64,33 @@
       "discountPercent": 41,
       "final": 341
     },
+    "2223980": {
+      "periodKey": "20:647",
+      "notifiedAt": "2026-12-11T02:07:39.962Z",
+      "title": "Nomad Drive",
+      "discountPercent": 20,
+      "final": 647
+    },
     "2254990": {
       "periodKey": "20:1079",
       "notifiedAt": "2026-12-04T17:30:49.465Z",
       "title": "Permafrost",
       "discountPercent": 20,
       "final": 1079
+    },
+    "2288340": {
+      "periodKey": "30:3233",
+      "notifiedAt": "2026-12-11T02:07:41.783Z",
+      "title": "ACE COMBAT 8: WINGS OF THEVE",
+      "discountPercent": 30,
+      "final": 3233
+    },
+    "2543830": {
+      "periodKey": "25:2399",
+      "notifiedAt": "2026-12-11T02:07:43.113Z",
+      "title": "Way of the Hunter 2",
+      "discountPercent": 25,
+      "final": 2399
     },
     "2747330": {
       "periodKey": "20:463",
@@ -92,6 +127,13 @@
       "discountPercent": 41,
       "final": 707
     },
+    "3156770": {
+      "periodKey": "30:1400",
+      "notifiedAt": "2026-12-11T02:07:44.937Z",
+      "title": "Witchfire",
+      "discountPercent": 30,
+      "final": 1400
+    },
     "3161310": {
       "periodKey": "15:1529",
       "notifiedAt": "2026-12-02T06:16:03.061Z",
@@ -119,6 +161,13 @@
       "title": "Anime Shop Simulator ✨",
       "discountPercent": 25,
       "final": 599
+    },
+    "3751260": {
+      "periodKey": "20:4799",
+      "notifiedAt": "2026-12-11T02:07:35.943Z",
+      "title": "The Blood of Dawnwalker",
+      "discountPercent": 20,
+      "final": 4799
     },
     "3764200": {
       "periodKey": "43:2991",
