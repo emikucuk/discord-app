@@ -115,6 +115,12 @@
       "store": "steam",
       "url": "https://www.gamerpower.com/open/call-of-juarez-gunslinger",
       "notifiedAt": "2026-12-09T23:51:41.967Z"
+    },
+    "epic:641526672f1141f68b0c0d2ae293e523": {
+      "title": "Skull and Bones Deluxe Edition",
+      "store": "epic",
+      "url": "https://store.epicgames.com/tr/p/skull-and-bones--deluxe-edition",
+      "notifiedAt": "2026-12-11T02:16:33.689Z"
     }
   }
 }
