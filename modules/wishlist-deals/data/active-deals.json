@@ -1,13 +1,6 @@
 {
   "version": 1,
   "deals": {
-    "440880": {
-      "periodKey": "80:99",
-      "notifiedAt": "2026-12-07T22:13:34.270Z",
-      "title": "The Count Lucanor",
-      "discountPercent": 80,
-      "final": 99
-    },
     "1227890": {
       "periodKey": "70:60",
       "notifiedAt": "2026-12-11T02:07:37.307Z",
@@ -210,6 +203,13 @@
       "title": "Fart Together",
       "discountPercent": 15,
       "final": 313
+    },
+    "5643690": {
+      "periodKey": "30:503",
+      "notifiedAt": "2026-12-15T05:48:44.848Z",
+      "title": "Quickdrive",
+      "discountPercent": 30,
+      "final": 503
     }
   }
 }
