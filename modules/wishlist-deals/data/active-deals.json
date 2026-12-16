@@ -106,20 +106,6 @@
       "discountPercent": 10,
       "final": 836
     },
-    "2756770": {
-      "periodKey": "65:244",
-      "notifiedAt": "2026-12-09T23:46:06.305Z",
-      "title": "Tavern Manager Simulator 🍻",
-      "discountPercent": 65,
-      "final": 244
-    },
-    "2880730": {
-      "periodKey": "41:707",
-      "notifiedAt": "2026-12-03T10:47:27.246Z",
-      "title": "AI2U-With You ‘Til The End",
-      "discountPercent": 41,
-      "final": 707
-    },
     "3156770": {
       "periodKey": "30:1400",
       "notifiedAt": "2026-12-11T02:07:44.937Z",
@@ -127,26 +113,12 @@
       "discountPercent": 30,
       "final": 1400
     },
-    "3212180": {
-      "periodKey": "40:299",
-      "notifiedAt": "2026-12-03T10:47:29.009Z",
-      "title": "Nightmare Shift",
-      "discountPercent": 40,
-      "final": 299
-    },
     "3357650": {
       "periodKey": "34:2969",
       "notifiedAt": "2026-12-04T17:30:55.681Z",
       "title": "PRAGMATA",
       "discountPercent": 34,
       "final": 2969
-    },
-    "3393280": {
-      "periodKey": "25:599",
-      "notifiedAt": "2026-12-09T23:46:07.758Z",
-      "title": "Anime Shop Simulator ✨",
-      "discountPercent": 25,
-      "final": 599
     },
     "3565480": {
       "periodKey": "20:458",
