@@ -1,13 +1,6 @@
 {
   "version": 1,
   "deals": {
-    "1227890": {
-      "periodKey": "70:60",
-      "notifiedAt": "2026-12-11T02:07:37.307Z",
-      "title": "Summer Memories",
-      "discountPercent": 70,
-      "final": 60
-    },
     "1374490": {
       "periodKey": "30:1399",
       "notifiedAt": "2026-12-11T02:07:38.635Z",
@@ -106,13 +99,6 @@
       "discountPercent": 10,
       "final": 836
     },
-    "3156770": {
-      "periodKey": "30:1400",
-      "notifiedAt": "2026-12-11T02:07:44.937Z",
-      "title": "Witchfire",
-      "discountPercent": 30,
-      "final": 1400
-    },
     "3357650": {
       "periodKey": "34:2969",
       "notifiedAt": "2026-12-04T17:30:55.681Z",
@@ -140,20 +126,6 @@
       "title": "Resident Evil Requiem",
       "discountPercent": 43,
       "final": 2991
-    },
-    "4369130": {
-      "periodKey": "30:524",
-      "notifiedAt": "2026-12-04T17:30:58.991Z",
-      "title": "Chop Chop Inc.",
-      "discountPercent": 30,
-      "final": 524
-    },
-    "4512570": {
-      "periodKey": "20:399",
-      "notifiedAt": "2026-12-06T17:31:58.668Z",
-      "title": "A Game About Chopping Trees",
-      "discountPercent": 20,
-      "final": 399
     },
     "5117550": {
       "periodKey": "15:313",
