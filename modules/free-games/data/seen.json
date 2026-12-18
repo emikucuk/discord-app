@@ -121,6 +121,24 @@
       "store": "epic",
       "url": "https://store.epicgames.com/tr/p/skull-and-bones--deluxe-edition",
       "notifiedAt": "2026-12-11T02:16:33.689Z"
+    },
+    "epic:b5d4165634b946f2a40e5162a7b6288f": {
+      "title": "My Time at Sandrock",
+      "store": "epic",
+      "url": "https://store.epicgames.com/tr/p/my-time-at-sandrock",
+      "notifiedAt": "2026-12-18T15:33:25.965Z"
+    },
+    "steam:2994": {
+      "title": "Breathedge (Steam) Key Giveaway",
+      "store": "steam",
+      "url": "https://www.gamerpower.com/open/breathedge-steam-key-giveaway",
+      "notifiedAt": "2026-12-18T15:33:25.965Z"
+    },
+    "gog:3894": {
+      "title": "Circle Empires (GOG) Giveaway",
+      "store": "gog",
+      "url": "https://www.gamerpower.com/open/circle-empires-gog-giveaway",
+      "notifiedAt": "2026-12-18T15:33:25.965Z"
     }
   }
 }
