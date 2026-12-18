@@ -1,6 +1,83 @@
 {
   "version": 1,
   "deals": {
+    "280680": {
+      "periodKey": "50:289",
+      "notifiedAt": "2026-12-18T15:28:42.369Z",
+      "title": "Krita",
+      "discountPercent": 50,
+      "final": 289
+    },
+    "440880": {
+      "periodKey": "80:99",
+      "notifiedAt": "2026-12-18T15:28:44.404Z",
+      "title": "The Count Lucanor",
+      "discountPercent": 80,
+      "final": 99
+    },
+    "524220": {
+      "periodKey": "60:1279",
+      "notifiedAt": "2026-12-18T15:28:46.276Z",
+      "title": "NieR:Automata™",
+      "discountPercent": 60,
+      "final": 1279
+    },
+    "611790": {
+      "periodKey": "69:774",
+      "notifiedAt": "2026-12-18T15:28:47.604Z",
+      "title": "House Party",
+      "discountPercent": 69,
+      "final": 774
+    },
+    "632300": {
+      "periodKey": "70:449",
+      "notifiedAt": "2026-12-18T15:28:49.008Z",
+      "title": "Hobo: Tough Life",
+      "discountPercent": 70,
+      "final": 449
+    },
+    "699130": {
+      "periodKey": "75:499",
+      "notifiedAt": "2026-12-18T15:28:36.503Z",
+      "title": "World War Z",
+      "discountPercent": 75,
+      "final": 499
+    },
+    "764930": {
+      "periodKey": "20:999",
+      "notifiedAt": "2026-12-18T15:28:50.467Z",
+      "title": "Hubert",
+      "discountPercent": 20,
+      "final": 999
+    },
+    "1003520": {
+      "periodKey": "65:69",
+      "notifiedAt": "2026-12-18T15:28:52.377Z",
+      "title": "Hentai Crush",
+      "discountPercent": 65,
+      "final": 69
+    },
+    "1202690": {
+      "periodKey": "90:44",
+      "notifiedAt": "2026-12-18T15:28:53.649Z",
+      "title": "Sex with the Devil",
+      "discountPercent": 90,
+      "final": 44
+    },
+    "1227890": {
+      "periodKey": "70:60",
+      "notifiedAt": "2026-12-18T15:28:55.134Z",
+      "title": "Summer Memories",
+      "discountPercent": 70,
+      "final": 60
+    },
+    "1313140": {
+      "periodKey": "60:499",
+      "notifiedAt": "2026-12-18T15:28:56.789Z",
+      "title": "Cult of the Lamb",
+      "discountPercent": 60,
+      "final": 499
+    },
     "1374490": {
       "periodKey": "30:1399",
       "notifiedAt": "2026-12-11T02:07:38.635Z",
@@ -15,12 +92,47 @@
       "discountPercent": 66,
       "final": 288
     },
+    "1501310": {
+      "periodKey": "20:999",
+      "notifiedAt": "2026-12-18T15:28:58.189Z",
+      "title": "The Ranchers",
+      "discountPercent": 20,
+      "final": 999
+    },
     "1588550": {
       "periodKey": "34:989",
       "notifiedAt": "2026-12-07T22:13:35.533Z",
       "title": "Cairn",
       "discountPercent": 34,
       "final": 989
+    },
+    "1598780": {
+      "periodKey": "30:734",
+      "notifiedAt": "2026-12-18T15:29:00.447Z",
+      "title": "Silly Polly Beast",
+      "discountPercent": 30,
+      "final": 734
+    },
+    "1607680": {
+      "periodKey": "60:319",
+      "notifiedAt": "2026-12-18T15:30:22.667Z",
+      "title": "Bread & Fred",
+      "discountPercent": 60,
+      "final": 319
+    },
+    "1621540": {
+      "periodKey": "30:489",
+      "notifiedAt": "2026-12-18T15:29:02.412Z",
+      "title": "Spooky Milk Life",
+      "discountPercent": 30,
+      "final": 489
+    },
+    "1627720": {
+      "periodKey": "50:1799",
+      "notifiedAt": "2026-12-18T15:28:38.027Z",
+      "title": "Lies of P",
+      "discountPercent": 50,
+      "final": 1799
     },
     "1643320": {
       "periodKey": "40:2579",
@@ -36,19 +148,68 @@
       "discountPercent": 30,
       "final": 573
     },
-    "1752080": {
-      "periodKey": "10:1615",
-      "notifiedAt": "2026-12-03T10:47:25.533Z",
-      "title": "HUNGER",
-      "discountPercent": 10,
-      "final": 1615
+    "1805320": {
+      "periodKey": "25:599",
+      "notifiedAt": "2026-12-18T15:29:04.256Z",
+      "title": "Romestead",
+      "discountPercent": 25,
+      "final": 599
     },
     "1820100": {
-      "periodKey": "41:341",
-      "notifiedAt": "2026-12-04T17:30:48.177Z",
+      "periodKey": "45:318",
+      "notifiedAt": "2026-12-18T15:29:05.682Z",
       "title": "DREAMOUT",
-      "discountPercent": 41,
-      "final": 341
+      "discountPercent": 45,
+      "final": 318
+    },
+    "1850570": {
+      "periodKey": "75:474",
+      "notifiedAt": "2026-12-18T15:29:07.351Z",
+      "title": "DEATH STRANDING DIRECTOR'S CUT",
+      "discountPercent": 75,
+      "final": 474
+    },
+    "1995520": {
+      "periodKey": "50:1499",
+      "notifiedAt": "2026-12-18T15:29:08.771Z",
+      "title": "Pax Dei",
+      "discountPercent": 50,
+      "final": 1499
+    },
+    "2001120": {
+      "periodKey": "40:2999",
+      "notifiedAt": "2026-12-18T15:30:23.940Z",
+      "title": "Split Fiction",
+      "discountPercent": 40,
+      "final": 2999
+    },
+    "2001760": {
+      "periodKey": "30:2449",
+      "notifiedAt": "2026-12-18T15:29:10.485Z",
+      "title": "Beast of Reincarnation",
+      "discountPercent": 30,
+      "final": 2449
+    },
+    "2016460": {
+      "periodKey": "50:899",
+      "notifiedAt": "2026-12-18T15:29:11.843Z",
+      "title": "Tales of the Shire: Bir Yüzüklerin Efendisi™ Oyunu",
+      "discountPercent": 50,
+      "final": 899
+    },
+    "2133520": {
+      "periodKey": "35:714",
+      "notifiedAt": "2026-12-18T15:29:13.632Z",
+      "title": "Ulukayın: Ertuğrul",
+      "discountPercent": 35,
+      "final": 714
+    },
+    "2215430": {
+      "periodKey": "50:2999",
+      "notifiedAt": "2026-12-18T15:29:14.983Z",
+      "title": "Ghost of Tsushima YÖNETMENİN SÜRÜMÜ",
+      "discountPercent": 50,
+      "final": 2999
     },
     "2223980": {
       "periodKey": "20:647",
@@ -56,6 +217,13 @@
       "title": "Nomad Drive",
       "discountPercent": 20,
       "final": 647
+    },
+    "2254890": {
+      "periodKey": "20:1199",
+      "notifiedAt": "2026-12-18T15:29:16.362Z",
+      "title": "致命解药 The Killing Antidote",
+      "discountPercent": 20,
+      "final": 1199
     },
     "2254990": {
       "periodKey": "20:1079",
@@ -71,12 +239,54 @@
       "discountPercent": 30,
       "final": 3233
     },
+    "2408820": {
+      "periodKey": "40:599",
+      "notifiedAt": "2026-12-18T15:29:17.921Z",
+      "title": "Luma Island",
+      "discountPercent": 40,
+      "final": 599
+    },
+    "2420660": {
+      "periodKey": "60:419",
+      "notifiedAt": "2026-12-18T15:29:19.758Z",
+      "title": "Neva",
+      "discountPercent": 60,
+      "final": 419
+    },
     "2543830": {
       "periodKey": "25:2399",
       "notifiedAt": "2026-12-11T02:07:43.113Z",
       "title": "Way of the Hunter 2",
       "discountPercent": 25,
       "final": 2399
+    },
+    "2582320": {
+      "periodKey": "35:616",
+      "notifiedAt": "2026-12-18T15:29:21.471Z",
+      "title": "Mixtape",
+      "discountPercent": 35,
+      "final": 616
+    },
+    "2608620": {
+      "periodKey": "85:53",
+      "notifiedAt": "2026-12-18T15:29:22.914Z",
+      "title": "Sex, Please",
+      "discountPercent": 85,
+      "final": 53
+    },
+    "2697000": {
+      "periodKey": "25:1731",
+      "notifiedAt": "2026-12-18T15:29:24.393Z",
+      "title": "The Legend of Khiimori",
+      "discountPercent": 25,
+      "final": 1731
+    },
+    "2703850": {
+      "periodKey": "60:599",
+      "notifiedAt": "2026-12-18T15:29:26.469Z",
+      "title": "Rooftops & Alleys: The Parkour Game",
+      "discountPercent": 60,
+      "final": 599
     },
     "2747330": {
       "periodKey": "20:463",
@@ -86,11 +296,11 @@
       "final": 463
     },
     "2748340": {
-      "periodKey": "40:1079",
-      "notifiedAt": "2026-12-04T17:30:52.405Z",
+      "periodKey": "50:799",
+      "notifiedAt": "2026-12-18T15:29:29.216Z",
       "title": "Goblin Cleanup",
-      "discountPercent": 40,
-      "final": 1079
+      "discountPercent": 50,
+      "final": 799
     },
     "2755480": {
       "periodKey": "10:836",
@@ -99,12 +309,152 @@
       "discountPercent": 10,
       "final": 836
     },
+    "2756770": {
+      "periodKey": "65:244",
+      "notifiedAt": "2026-12-18T15:29:31.346Z",
+      "title": "Tavern Manager Simulator 🍻",
+      "discountPercent": 65,
+      "final": 244
+    },
+    "2794830": {
+      "periodKey": "45:549",
+      "notifiedAt": "2026-12-18T15:29:32.672Z",
+      "title": "Cinnabunny",
+      "discountPercent": 45,
+      "final": 549
+    },
+    "2821610": {
+      "periodKey": "90:299",
+      "notifiedAt": "2026-12-18T15:29:34.015Z",
+      "title": "Echoes of the End: Enhanced Edition",
+      "discountPercent": 90,
+      "final": 299
+    },
+    "2846530": {
+      "periodKey": "20:684",
+      "notifiedAt": "2026-12-18T15:29:35.422Z",
+      "title": "BrokenLore: FOLLOW",
+      "discountPercent": 20,
+      "final": 684
+    },
+    "2880730": {
+      "periodKey": "41:707",
+      "notifiedAt": "2026-12-18T15:29:36.757Z",
+      "title": "AI2U-With You ‘Til The End",
+      "discountPercent": 41,
+      "final": 707
+    },
+    "2887580": {
+      "periodKey": "30:2099",
+      "notifiedAt": "2026-12-18T15:29:38.776Z",
+      "title": "Active Matter",
+      "discountPercent": 30,
+      "final": 2099
+    },
+    "2929250": {
+      "periodKey": "20:999",
+      "notifiedAt": "2026-12-18T15:29:40.606Z",
+      "title": "over the hill",
+      "discountPercent": 20,
+      "final": 999
+    },
+    "2977620": {
+      "periodKey": "50:399",
+      "notifiedAt": "2026-12-18T15:29:41.940Z",
+      "title": "Squirreled Away",
+      "discountPercent": 50,
+      "final": 399
+    },
+    "3008740": {
+      "periodKey": "50:239",
+      "notifiedAt": "2026-12-18T15:29:44.367Z",
+      "title": "Winter Burrow",
+      "discountPercent": 50,
+      "final": 239
+    },
+    "3047750": {
+      "periodKey": "50:599",
+      "notifiedAt": "2026-12-18T15:29:46.472Z",
+      "title": "Herdling",
+      "discountPercent": 50,
+      "final": 599
+    },
+    "3053950": {
+      "periodKey": "35:555",
+      "notifiedAt": "2026-12-18T15:29:47.912Z",
+      "title": "Dungeon Rampage Remastered",
+      "discountPercent": 35,
+      "final": 555
+    },
+    "3156770": {
+      "periodKey": "30:1400",
+      "notifiedAt": "2026-12-18T15:29:49.364Z",
+      "title": "Witchfire",
+      "discountPercent": 30,
+      "final": 1400
+    },
+    "3167920": {
+      "periodKey": "35:584",
+      "notifiedAt": "2026-12-18T15:29:51.266Z",
+      "title": "Low-Budget Repairs",
+      "discountPercent": 35,
+      "final": 584
+    },
+    "3172440": {
+      "periodKey": "25:599",
+      "notifiedAt": "2026-12-18T15:29:53.078Z",
+      "title": "One Move Away",
+      "discountPercent": 25,
+      "final": 599
+    },
+    "3212180": {
+      "periodKey": "50:249",
+      "notifiedAt": "2026-12-18T15:29:54.542Z",
+      "title": "Nightmare Shift",
+      "discountPercent": 50,
+      "final": 249
+    },
+    "3282300": {
+      "periodKey": "20:1039",
+      "notifiedAt": "2026-12-18T15:29:56.388Z",
+      "title": "Mistfall Hunter",
+      "discountPercent": 20,
+      "final": 1039
+    },
+    "3326230": {
+      "periodKey": "30:559",
+      "notifiedAt": "2026-12-18T15:29:57.796Z",
+      "title": "Hozy",
+      "discountPercent": 30,
+      "final": 559
+    },
     "3357650": {
       "periodKey": "34:2969",
       "notifiedAt": "2026-12-04T17:30:55.681Z",
       "title": "PRAGMATA",
       "discountPercent": 34,
       "final": 2969
+    },
+    "3363270": {
+      "periodKey": "50:224",
+      "notifiedAt": "2026-12-18T15:29:59.592Z",
+      "title": "Fischer's Fishing Journey",
+      "discountPercent": 50,
+      "final": 224
+    },
+    "3393280": {
+      "periodKey": "30:559",
+      "notifiedAt": "2026-12-18T15:30:01.553Z",
+      "title": "Anime Shop Simulator ✨",
+      "discountPercent": 30,
+      "final": 559
+    },
+    "3483740": {
+      "periodKey": "35:519",
+      "notifiedAt": "2026-12-18T15:30:04.505Z",
+      "title": "Cast n Chill",
+      "discountPercent": 35,
+      "final": 519
     },
     "3565480": {
       "periodKey": "20:458",
@@ -113,12 +463,33 @@
       "discountPercent": 20,
       "final": 458
     },
+    "3581230": {
+      "periodKey": "20:684",
+      "notifiedAt": "2026-12-18T15:30:05.904Z",
+      "title": "Cozy Game Restoration",
+      "discountPercent": 20,
+      "final": 684
+    },
+    "3629430": {
+      "periodKey": "20:879",
+      "notifiedAt": "2026-12-18T15:30:07.392Z",
+      "title": "DREADMOOR",
+      "discountPercent": 20,
+      "final": 879
+    },
+    "3640200": {
+      "periodKey": "40:377",
+      "notifiedAt": "2026-12-18T15:30:08.836Z",
+      "title": "Dawson Oaks Trailer Park",
+      "discountPercent": 40,
+      "final": 377
+    },
     "3751260": {
-      "periodKey": "20:4799",
-      "notifiedAt": "2026-12-11T02:07:35.943Z",
+      "periodKey": "20:3999",
+      "notifiedAt": "2026-12-18T15:28:39.438Z",
       "title": "The Blood of Dawnwalker",
       "discountPercent": 20,
-      "final": 4799
+      "final": 3999
     },
     "3764200": {
       "periodKey": "43:2991",
@@ -126,6 +497,62 @@
       "title": "Resident Evil Requiem",
       "discountPercent": 43,
       "final": 2991
+    },
+    "3812600": {
+      "periodKey": "25:749",
+      "notifiedAt": "2026-12-18T15:30:10.632Z",
+      "title": "ReStory: Chill Electronics Repairs",
+      "discountPercent": 25,
+      "final": 749
+    },
+    "3834090": {
+      "periodKey": "30:405",
+      "notifiedAt": "2026-12-18T15:30:12.019Z",
+      "title": "YAPYAP",
+      "discountPercent": 30,
+      "final": 405
+    },
+    "3861710": {
+      "periodKey": "25:599",
+      "notifiedAt": "2026-12-18T15:30:13.462Z",
+      "title": "Otterly Lost",
+      "discountPercent": 25,
+      "final": 599
+    },
+    "4094350": {
+      "periodKey": "20:796",
+      "notifiedAt": "2026-12-18T15:30:15.337Z",
+      "title": "Online: 404",
+      "discountPercent": 20,
+      "final": 796
+    },
+    "4269100": {
+      "periodKey": "20:399",
+      "notifiedAt": "2026-12-18T15:28:40.891Z",
+      "title": "What'Sub",
+      "discountPercent": 20,
+      "final": 399
+    },
+    "4369130": {
+      "periodKey": "35:486",
+      "notifiedAt": "2026-12-18T15:30:17.781Z",
+      "title": "Chop Chop Inc.",
+      "discountPercent": 35,
+      "final": 486
+    },
+    "4435490": {
+      "periodKey": "30:4899",
+      "notifiedAt": "2026-12-18T15:30:19.054Z",
+      "title": "Call of Duty®: Modern Warfare® 4",
+      "discountPercent": 30,
+      "final": 4899
+    },
+    "4512570": {
+      "periodKey": "25:374",
+      "notifiedAt": "2026-12-18T15:30:20.840Z",
+      "title": "A Game About Chopping Trees",
+      "discountPercent": 25,
+      "final": 374
     },
     "5117550": {
       "periodKey": "15:313",
