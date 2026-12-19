@@ -526,6 +526,13 @@
       "discountPercent": 20,
       "final": 796
     },
+    "4252290": {
+      "periodKey": "50:249",
+      "notifiedAt": "2026-12-19T14:46:46.271Z",
+      "title": "Meowgic",
+      "discountPercent": 50,
+      "final": 249
+    },
     "4269100": {
       "periodKey": "20:399",
       "notifiedAt": "2026-12-18T15:28:40.891Z",
