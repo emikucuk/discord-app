@@ -560,13 +560,6 @@
       "title": "Potato Please",
       "discountPercent": 10,
       "final": 647
-    },
-    "5643690": {
-      "periodKey": "30:503",
-      "notifiedAt": "2026-12-15T05:48:44.848Z",
-      "title": "Quickdrive",
-      "discountPercent": 30,
-      "final": 503
     }
   }
 }
