@@ -211,6 +211,18 @@
       "store": "epic",
       "url": "https://store.epicgames.com/tr/p/the-survivalists-a43bfc",
       "notifiedAt": "2026-12-29T16:55:30.204Z"
+    },
+    "epic:59e442a7230d4f5ea04d51c79d4eda1e": {
+      "title": "Another Crab's Treasure",
+      "store": "epic",
+      "url": "https://store.epicgames.com/tr/p/another-crabs-treasure-643c46",
+      "notifiedAt": "2026-12-30T16:46:41.044Z"
+    },
+    "gog:3921": {
+      "title": "Anna's Quest (GOG) Giveaway",
+      "store": "gog",
+      "url": "https://www.gamerpower.com/open/annas-quest-gog-giveaway",
+      "notifiedAt": "2026-12-30T16:46:41.044Z"
     }
   }
 }
