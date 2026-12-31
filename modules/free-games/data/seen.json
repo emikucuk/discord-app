@@ -223,6 +223,18 @@
       "store": "gog",
       "url": "https://www.gamerpower.com/open/annas-quest-gog-giveaway",
       "notifiedAt": "2026-12-30T16:46:41.044Z"
+    },
+    "epic:bc46e442de0b4d2aaf317a947e1c0ce1": {
+      "title": "PAYDAY 3",
+      "store": "epic",
+      "url": "https://store.epicgames.com/tr/p/payday-3",
+      "notifiedAt": "2026-12-31T16:56:37.681Z"
+    },
+    "steam:app-24010": {
+      "title": "Train Simulator Classic",
+      "store": "steam",
+      "url": "https://store.steampowered.com/app/24010/?l=turkish",
+      "notifiedAt": "2026-12-31T16:56:37.681Z"
     }
   }
 }
